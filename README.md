@@ -8,10 +8,10 @@ This project digs into 10,000 bank customer records to find out what kind of cus
 
 Tools: Python, Pandas, Matplotlib, Seaborn, Jupyter Notebook
 
-Problem Statement :
+**Problem Statement** :
 A bank is losing 1 in 5 customers with no clear understanding of who is leaving or why.   This project uses customer data to identify which groups are at the highest risk of leaving so the bank knows where to focus its retention efforts.
 
-Objective  :
+**Objective**  :
  - Calculate the actual churn rate across customer segments — age, geography, gender,         product count, and activity status.
  - Identify which factors have the strongest link to churn.
  - Provide a clear, data-backed starting point for retention decisions.
